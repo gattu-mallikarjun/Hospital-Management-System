@@ -1,0 +1,19 @@
+# Object files
+*.o
+
+# Compiled executable
+hospital_management
+
+# Debug files
+*.out
+*.exe
+
+# Backup files
+*~
+*.bak
+
+# Editor files
+.vscode/
+.idea/
+# Build directory
+build/
