@@ -1,8 +1,8 @@
-\# Hospital Management System – Project Documentation
+﻿# Hospital Management System â€“ Project Documentation
 
 
 
-\## 1. Project Introduction
+## 1. Project Introduction
 
 
 
@@ -18,27 +18,27 @@ The project demonstrates the practical use of pointers, structures, dynamic memo
 
 
 
-\## 2. Project Objectives
+## 2. Project Objectives
 
 
 
-\- Maintain patient records.
+- Maintain patient records.
 
-\- Register and manage patient information.
+- Register and manage patient information.
 
-\- Search and delete patient records.
+- Search and delete patient records.
 
-\- Organize patients through a waiting queue.
+- Organize patients through a waiting queue.
 
-\- Manage patient consultations.
+- Manage patient consultations.
 
-\- Maintain consultation history.
+- Maintain consultation history.
 
-\- Display basic hospital statistics.
+- Display basic hospital statistics.
 
 
 
-\## 3. System Modules
+## 3. System Modules
 
 
 
@@ -60,11 +60,11 @@ The project demonstrates the practical use of pointers, structures, dynamic memo
 
 
 
-\## 4. Data Structures
+## 4. Data Structures
 
 
 
-\### 4.1 Doubly Linked List
+### 4.1 Doubly Linked List
 
 
 
@@ -76,17 +76,17 @@ Each node maintains patient information and links to the previous and next nodes
 
 
 
-\*\*Advantages:\*\*
+**Advantages:**
 
-\- Dynamic memory allocation.
+- Dynamic memory allocation.
 
-\- Efficient insertion and deletion when a node is available.
+- Efficient insertion and deletion when a node is available.
 
-\- Traversal in both directions.
+- Traversal in both directions.
 
 
 
-\### 4.2 Singly Linked List
+### 4.2 Singly Linked List
 
 
 
@@ -102,35 +102,35 @@ The queue follows the First In, First Out (FIFO) principle.
 
 
 
-\*\*Advantages:\*\*
+**Advantages:**
 
-\- Dynamic queue management.
+- Dynamic queue management.
 
-\- Maintains patient arrival order.
+- Maintains patient arrival order.
 
-\- Supports insertion and removal operations.
-
-
-
-\## 5. Technologies and Tools
+- Supports insertion and removal operations.
 
 
 
-\- C Programming Language
-
-\- GCC Compiler
-
-\- Linux / Ubuntu
-
-\- GNU Make
-
-\- Git
-
-\- GitHub
+## 5. Technologies and Tools
 
 
 
-\## 6. Build and Execution
+- C Programming Language
+
+- GCC Compiler
+
+- Linux / Ubuntu
+
+- GNU Make
+
+- Git
+
+- GitHub
+
+
+
+## 6. Build and Execution
 
 
 
@@ -152,7 +152,7 @@ Run the application:
 
 ```bash
 
-./hospital\_management
+./hospital_management
 
 ```
 
@@ -170,7 +170,7 @@ make clean
 
 
 
-\## 7. Memory Management
+## 7. Memory Management
 
 
 
@@ -182,23 +182,23 @@ Patient and queue records are maintained in memory. The application does not pro
 
 
 
-\## 8. Project Limitations
+## 8. Project Limitations
 
 
 
-\- Console-based user interface.
+- Console-based user interface.
 
-\- No database integration.
+- No database integration.
 
-\- Patient and consultation information is not persistent between executions.
+- Patient and consultation information is not persistent between executions.
 
-\- No network-based functionality.
+- No network-based functionality.
 
-\- Testing is primarily manual.
+- Testing is primarily manual.
 
 
 
-\## 9. Conclusion
+## 9. Conclusion
 
 
 
@@ -210,13 +210,12 @@ It also provides experience in modular programming, compilation, debugging, Linu
 
 
 
-\---
+---
 
 
 
-\*\*Project:\*\* Hospital Management System  
+**Project:** Hospital Management System
 
-\*\*Developed by:\*\* Mallikarjun Gattu  
+**Developed by:** Mallikarjun Gattu
 
-\*\*Programming Language:\*\* C
-
+**Programming Language:** C

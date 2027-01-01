@@ -116,9 +116,9 @@ The application's major operations were manually exercised during development. T
 
 
 
-\*\*Project:\*\* Hospital Management System  
+\*\*Project:\*\* Hospital Management System
 
-\*\*Language:\*\* C  
+\*\*Language:\*\* C
 
 \*\*Testing Type:\*\* Manual Testing
 
