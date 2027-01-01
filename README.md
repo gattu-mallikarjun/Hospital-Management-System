@@ -134,11 +134,21 @@ The following screenshots demonstrate the main features and execution of the Hos
 
 ## 🏗️ System Design and Documentation
 
-Project design diagrams, workflow explanations, and technical documentation are maintained in the following directories:
+### System Architecture
 
-- **assets/diagrams/** – System architecture and application workflow diagrams.
-- **docs/** – Project documentation, design explanations, and test cases.
+The following diagram illustrates the high-level architecture of the Hospital Management System, including its main modules and data structures.
 
+![System Architecture](assets/diagrams/system-architecture.png)
+
+### Application Workflow
+
+The application workflow describes the sequence of operations available through the main menu.
+
+[View Application Workflow](docs/application-workflow.md)
+
+### Documentation
+
+Additional project documentation and sample outputs are maintained in the `docs/` directory.
 ## 🧪 Testing
 
 The application has been manually tested for its major operations, including:
