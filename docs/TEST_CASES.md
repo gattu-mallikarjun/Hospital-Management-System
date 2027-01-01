@@ -1,8 +1,8 @@
-\# Hospital Management System – Test Cases
+﻿# Hospital Management System – Test Cases
 
 
 
-\## 1. Introduction
+## 1. Introduction
 
 
 
@@ -10,7 +10,7 @@ This document describes the manual test cases performed on the Hospital Manageme
 
 
 
-\## 2. Test Environment
+## 2. Test Environment
 
 
 
@@ -30,7 +30,7 @@ This document describes the manual test cases performed on the Hospital Manageme
 
 
 
-\## 3. Test Cases
+## 3. Test Cases
 
 
 
@@ -62,7 +62,7 @@ This document describes the manual test cases performed on the Hospital Manageme
 
 
 
-\## 4. Testing Approach
+## 4. Testing Approach
 
 
 
@@ -74,23 +74,23 @@ The following major areas were checked:
 
 
 
-\- Patient registration and record display.
+- Patient registration and record display.
 
-\- Patient searching and deletion.
+- Patient searching and deletion.
 
-\- Waiting queue insertion and display.
+- Waiting queue insertion and display.
 
-\- Consultation processing.
+- Consultation processing.
 
-\- Consultation history and last consulted patient.
+- Consultation history and last consulted patient.
 
-\- Hospital analytics.
+- Hospital analytics.
 
-\- Program termination.
+- Program termination.
 
 
 
-\## 5. Test Summary
+## 5. Test Summary
 
 
 
@@ -98,31 +98,30 @@ The application's major operations were manually exercised during development. T
 
 
 
-\## 6. Limitations
+## 6. Limitations
 
 
 
-\- Testing was performed manually through the console interface.
+- Testing was performed manually through the console interface.
 
-\- Automated unit testing was not implemented.
+- Automated unit testing was not implemented.
 
-\- Patient and consultation records are maintained in memory.
+- Patient and consultation records are maintained in memory.
 
-\- Data is not retained after program termination.
-
-
-
-\---
+- Data is not retained after program termination.
 
 
 
-\*\*Project:\*\* Hospital Management System
+---
 
 
 
-\*\*Language:\*\* C
+**Project:** Hospital Management System
 
 
 
-\*\*Testing Type:\*\* Manual Testing
+**Language:** C
 
+
+
+**Testing Type:** Manual Testing

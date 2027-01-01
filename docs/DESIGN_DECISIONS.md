@@ -1,8 +1,8 @@
-\# Hospital Management System – Design Decisions
+﻿# Hospital Management System – Design Decisions
 
 
 
-\## 1. Introduction
+## 1. Introduction
 
 
 
@@ -14,163 +14,163 @@ The application uses modular C programming and linked-list data structures to ma
 
 
 
-\## 2. Choice of Programming Language
+## 2. Choice of Programming Language
 
 
 
-\*\*Decision:\*\* C programming language.
+**Decision:** C programming language.
 
 
 
-\*\*Reason:\*\*
+**Reason:**
 
-\- Provides direct control over memory management.
+- Provides direct control over memory management.
 
-\- Supports pointers and structures.
+- Supports pointers and structures.
 
-\- Suitable for implementing linked lists and queues.
+- Suitable for implementing linked lists and queues.
 
-\- Helps demonstrate fundamental programming concepts.
+- Helps demonstrate fundamental programming concepts.
 
 
 
-\## 3. Choice of Data Structures
+## 3. Choice of Data Structures
 
 
 
-\### 3.1 Doubly Linked List for Patient Records
+### 3.1 Doubly Linked List for Patient Records
 
 
 
-\*\*Decision:\*\* Use a doubly linked list to maintain patient records.
+**Decision:** Use a doubly linked list to maintain patient records.
 
 
 
-\*\*Reason:\*\*
+**Reason:**
 
-\- Supports dynamic record management.
+- Supports dynamic record management.
 
-\- Each node maintains links to both previous and next nodes.
+- Each node maintains links to both previous and next nodes.
 
-\- Allows traversal in both directions.
+- Allows traversal in both directions.
 
 
 
-\### 3.2 Singly Linked List for Waiting Queue
+### 3.2 Singly Linked List for Waiting Queue
 
 
 
-\*\*Decision:\*\* Use a singly linked list for the patient waiting queue.
+**Decision:** Use a singly linked list for the patient waiting queue.
 
 
 
-\*\*Reason:\*\*
+**Reason:**
 
-\- Supports dynamic queue operations.
+- Supports dynamic queue operations.
 
-\- Maintains the order in which patients enter the queue.
+- Maintains the order in which patients enter the queue.
 
-\- Follows the FIFO (First In, First Out) principle.
+- Follows the FIFO (First In, First Out) principle.
 
 
 
-\## 4. Modular Program Structure
+## 4. Modular Program Structure
 
 
 
-\*\*Decision:\*\* Divide the application into separate source and header files.
+**Decision:** Divide the application into separate source and header files.
 
 
 
-\*\*Reason:\*\*
+**Reason:**
 
-\- Separates different responsibilities.
+- Separates different responsibilities.
 
-\- Improves code organization.
+- Improves code organization.
 
-\- Makes individual modules easier to understand.
+- Makes individual modules easier to understand.
 
-\- Supports maintenance and future development.
+- Supports maintenance and future development.
 
 
 
-\## 5. Build System
+## 5. Build System
 
 
 
-\*\*Decision:\*\* Use GNU Make with a Makefile.
+**Decision:** Use GNU Make with a Makefile.
 
 
 
-\*\*Reason:\*\*
+**Reason:**
 
-\- Simplifies compilation of multiple source files.
+- Simplifies compilation of multiple source files.
 
-\- Avoids repeatedly entering long GCC commands.
+- Avoids repeatedly entering long GCC commands.
 
-\- Provides a convenient clean target for generated files.
+- Provides a convenient clean target for generated files.
 
 
 
-\## 6. Runtime Data Storage
+## 6. Runtime Data Storage
 
 
 
-\*\*Decision:\*\* Use in-memory data structures.
+**Decision:** Use in-memory data structures.
 
 
 
-\*\*Reason:\*\*
+**Reason:**
 
-\- Demonstrates dynamic memory allocation.
+- Demonstrates dynamic memory allocation.
 
-\- Keeps the project focused on C programming and data structures.
+- Keeps the project focused on C programming and data structures.
 
-\- Avoids additional database dependencies.
+- Avoids additional database dependencies.
 
 
 
-\*\*Trade-off:\*\* Patient and consultation information is not permanently stored and is lost when the application terminates.
+**Trade-off:** Patient and consultation information is not permanently stored and is lost when the application terminates.
 
 
 
-\## 7. User Interface
+## 7. User Interface
 
 
 
-\*\*Decision:\*\* Use a menu-driven console interface.
+**Decision:** Use a menu-driven console interface.
 
 
 
-\*\*Reason:\*\*
+**Reason:**
 
-\- Provides simple interaction.
+- Provides simple interaction.
 
-\- Allows users to select different hospital operations.
+- Allows users to select different hospital operations.
 
-\- Keeps the implementation focused on core C concepts.
+- Keeps the implementation focused on core C concepts.
 
 
 
-\## 8. Development Environment
+## 8. Development Environment
 
 
 
-\*\*Decision:\*\* Develop and execute the application in Linux using GCC and GNU Make.
+**Decision:** Develop and execute the application in Linux using GCC and GNU Make.
 
 
 
-\*\*Reason:\*\*
+**Reason:**
 
-\- Provides a standard C development environment.
+- Provides a standard C development environment.
 
-\- Supports multi-file compilation.
+- Supports multi-file compilation.
 
-\- Helps practise Linux command-line development.
+- Helps practise Linux command-line development.
 
 
 
-\## 9. Future Improvements
+## 9. Future Improvements
 
 
 
@@ -178,19 +178,19 @@ Possible improvements include:
 
 
 
-\- Database integration for permanent patient records.
+- Database integration for permanent patient records.
 
-\- Graphical user interface.
+- Graphical user interface.
 
-\- User authentication and access control.
+- User authentication and access control.
 
-\- Automated testing.
+- Automated testing.
 
-\- Improved reporting and analytics.
+- Improved reporting and analytics.
 
 
 
-\## 10. Conclusion
+## 10. Conclusion
 
 
 
@@ -202,13 +202,12 @@ The decisions prioritize learning, clarity, and practical implementation of core
 
 
 
-\---
+---
 
 
 
-\*\*Project:\*\* Hospital Management System
+**Project:** Hospital Management System
 
 
 
-\*\*Developed by:\*\* Mallikarjun Gattu
-
+**Developed by:** Mallikarjun Gattu
