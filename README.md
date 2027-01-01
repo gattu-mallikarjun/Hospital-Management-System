@@ -96,9 +96,39 @@ make clean
 
 ## 📸 Screenshots
 
-Screenshots demonstrating the application will be added here.
+## 📸 Screenshots
 
-## 📊 Project Documentation
+The following screenshots demonstrate the main features and execution of the Hospital Management System.
+
+### 1. Main Menu
+![Main Menu](assets/screenshots/01-main-menu.png)
+
+### 2. Patient Registration
+![Patient Registration](assets/screenshots/02-patient-registration.png)
+
+### 3. Registered Patients
+![Registered Patients](assets/screenshots/03-registered-patients.png)
+
+### 4. Patient Search
+![Patient Search](assets/screenshots/04-patient-search.png)
+
+### 5. Waiting Queue
+![Waiting Queue](assets/screenshots/05-waiting-queue.png)
+
+### 6. Patient Consultation
+![Patient Consultation](assets/screenshots/06-patient-consultation.png)
+
+### 7. Consultation History
+![Consultation History](assets/screenshots/07-consultation-history.png)
+
+### 8. Last Consulted Patient
+![Last Consulted Patient](assets/screenshots/08-last-consulted-patient.png)
+
+### 9. Hospital Analytics
+![Hospital Analytics](assets/screenshots/09-hospital-analytics.png)
+
+### 10. Exit Success
+![Exit Success](assets/screenshots/10-exit-success.png)## 📊 Project Documentation
 
 Architecture diagrams, workflow diagrams and sample program outputs will be maintained in the `assets/` and `docs/` directories.
 
