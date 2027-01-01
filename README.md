@@ -1,23 +1,27 @@
 # 🏥 Hospital Management System
 
-A modular, console-based **Hospital Management System developed in C** using linked-list data structures. This project provides basic patient record management, waiting queue handling, consultation tracking and hospital analytics.
+A modular, console-based **Hospital Management System developed in C** using linked-list data structures. The application provides patient record management, waiting queue handling, consultation tracking, and basic hospital analytics.
 
 ## 📌 Project Overview
 
-The Hospital Management System is designed to simplify the management of patient information and hospital operations through a menu-driven application.
+The Hospital Management System is designed to simplify basic patient information management and hospital operations through a menu-driven application.
 
-It uses dynamic memory allocation and linked lists to manage patient records and waiting queues efficiently.
+It uses dynamic memory allocation, structures, pointers, and linked lists to manage patient records and waiting queues.
+
+The project is developed as a practical implementation of C programming concepts and data structures in a Linux environment.
 
 ## ✨ Features
 
 - Patient registration and record management
-- Display and search patient records
+- Display registered patient records
+- Search patient records
 - Delete patient records by ID or name
 - Patient waiting queue management
 - Patient consultation management
 - Consultation history tracking
 - Last consulted patient details
 - Hospital statistics and analytics
+- Menu-driven console interface
 
 ## 🧠 Data Structures Used
 
@@ -28,11 +32,12 @@ It uses dynamic memory allocation and linked lists to manage patient records and
 
 ## 🛠️ Technologies Used
 
-- **Language:** C
+- **Programming Language:** C
 - **Compiler:** GCC
 - **Operating System:** Linux / Ubuntu
-- **Build Tool:** Makefile
+- **Build Tool:** GNU Make
 - **Version Control:** Git and GitHub
+- **Concepts:** Pointers, Structures, Dynamic Memory Allocation and Linked Lists
 
 ## 📂 Project Structure
 
@@ -60,7 +65,6 @@ Hospital-Management-System/
 │   └── diagrams/
 │
 ├── docs/
-│   └── sample_outputs/
 │
 ├── Makefile
 ├── .gitignore
@@ -94,9 +98,7 @@ make
 make clean
 ```
 
-## 📸 Screenshots
-
-## 📸 Screenshots
+## 📸 Application Screenshots
 
 The following screenshots demonstrate the main features and execution of the Hospital Management System.
 
@@ -127,19 +129,47 @@ The following screenshots demonstrate the main features and execution of the Hos
 ### 9. Hospital Analytics
 ![Hospital Analytics](assets/screenshots/09-hospital-analytics.png)
 
-### 10. Exit Success
-![Exit Success](assets/screenshots/10-exit-success.png)## 📊 Project Documentation
+### 10. Exit
+![Exit Success](assets/screenshots/10-exit-success.png)
 
-Architecture diagrams, workflow diagrams and sample program outputs will be maintained in the `assets/` and `docs/` directories.
+## 🏗️ System Design and Documentation
+
+Project design diagrams, workflow explanations, and technical documentation are maintained in the following directories:
+
+- **assets/diagrams/** – System architecture and application workflow diagrams.
+- **docs/** – Project documentation, design explanations, and test cases.
+
+## 🧪 Testing
+
+The application has been manually tested for its major operations, including:
+
+- Patient registration and display
+- Patient searching and deletion
+- Waiting queue insertion and display
+- Patient consultation
+- Consultation history
+- Hospital analytics
+- Program exit
+
+Detailed test cases and expected results can be documented in the `docs/` directory.
+
+## ⚠️ Project Scope and Limitations
+
+- This is a console-based academic project.
+- Patient and consultation information is maintained using in-memory data structures.
+- Records are not permanently stored in a database or file.
+- The project does not include a graphical user interface or network-based functionality.
 
 ## 🎯 Learning Outcomes
 
 - Practical implementation of linked lists in C.
 - Understanding dynamic memory allocation.
-- Modular programming using header and source files.
 - Working with pointers and structures.
-- Building and managing multi-file C projects using Makefiles.
+- Modular programming using header and source files.
+- Implementing queue operations.
+- Building multi-file C projects using Makefiles.
 - Compiling and testing applications in a Linux environment.
+- Managing source code using Git and GitHub.
 
 ## 👨‍💻 Author
 
