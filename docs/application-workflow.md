@@ -1,4 +1,9 @@
-﻿flowchart TD
+# Hospital Management System - Application Workflow
+
+The following flowchart illustrates the main menu operations and application flow.
+
+```mermaid
+flowchart TD
     A([Start]) --> B[Initialize Data Structures]
     B --> C[Display Main Menu]
     C --> D{Select Option}
